@@ -5,7 +5,7 @@ Removes all the reposts from your TikTok profile.
 Made by: Annis / eteb. This bot is free. If you paid for it, you got scammed. The real one is at https://github.com/eteb/TiktokUnreposter.
 
 # Stars List
-5 ⭐ = Unbookmark Option | Status: [Not Reached]
+5 ⭐ = Unbookmark Posts Option | Status: [Not Reached]
 
 10 ⭐ = Unlike Posts Option | Status: [Not Reached]
 
