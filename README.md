@@ -4,6 +4,12 @@ Removes all the reposts from your TikTok profile.
 
 Made by: Annis / eteb. This bot is free. If you paid for it, you got scammed. The real one is at https://github.com/eteb/TiktokUnreposter.
 
+# Stars List
+5 ⭐ = Boomark Remover | Status: [Not Reached]
+
+10 ⭐ = Adding Unlike Bot | Status: [Not Reached]
+
+
 ## How to use
 
 1. Install [Python](https://www.python.org/downloads/) (3.10 or newer). Tick **Add python.exe to PATH** when installing.
